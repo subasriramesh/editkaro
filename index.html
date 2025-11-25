@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EditKaro - Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">EditKaro<span class="dot">.</span></h1>
+      <nav class="nav">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="short">Short Videos</button>
+        <button class="filter-btn" data-filter="long">Long Videos</button>
+        <button class="filter-btn" data-filter="gaming">Gaming</button>
+        <button class="filter-btn" data-filter="ads">eCommerce Ads</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Creative Video Editing & Social Media Content</h2>
+        <p>Specialists in short-form videos, ads, color grading, and documentary styles.</p>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-grid">
+      <!-- Portfolio items -->
+      <article class="card" data-category="short">
+        <div class="media">
+          <video muted playsinline preload="metadata" poster="assets/poster1.jpg">
+            <source src="assets/sample1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <button class="play-btn" aria-label="Preview">▶</button>
+        </div>
+        <div class="card-body">
+          <h3>Social Short — Food Edit</h3>
+          <p class="meta">Short • Color Grading</p>
+          <div class="tags">Short • Color</div>
+        </div>
+      </article>
+
+      <article class="card" data-category="long">
+        <div class="media">
+          <video muted playsinline preload="metadata" poster="assets/poster2.jpg">
+            <source src="assets/sample2.mp4" type="video/mp4">
+          </video>
+          <button class="play-btn" aria-label="Preview">▶</button>
+        </div>
+        <div class="card-body">
+          <h3>Documentary — Street Stories</h3>
+          <p class="meta">Long • Documentary</p>
+          <div class="tags">Documentary • Long</div>
+        </div>
+      </article>
+
+      <article class="card" data-category="gaming">
+        <div class="media">
+          <video muted playsinline preload="metadata" poster="assets/poster3.jpg">
+            <source src="assets/sample3.mp4" type="video/mp4">
+          </video>
+          <button class="play-btn" aria-label="Preview">▶</button>
+        </div>
+        <div class="card-body">
+          <h3>Gaming Highlights • Montage</h3>
+          <p class="meta">Gaming • Montage</p>
+          <div class="tags">Gaming • Montage</div>
+        </div>
+      </article>
+
+      <article class="card" data-category="ads">
+        <div class="media">
+          <video muted playsinline preload="metadata" poster="assets/poster4.jpg">
+            <source src="assets/sample4.mp4" type="video/mp4">
+          </video>
+          <button class="play-btn" aria-label="Preview">▶</button>
+        </div>
+        <div class="card-body">
+          <h3>eCommerce — Product Ad</h3>
+          <p class="meta">Ad • Ecommerce</p>
+          <div class="tags">Ad • eCommerce</div>
+        </div>
+      </article>
+
+      <!-- Add more items as needed -->
+    </section>
+  </main>
+
+  <!-- Lightbox modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="closeLightbox" class="close">✕</button>
+    <div class="lightbox-content">
+      <video id="lightboxVideo" controls playsinline></video>
+      <div id="lightboxCaption" class="caption"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© EditKaro — Social Media & Video Editing Agency</p>
+   
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
